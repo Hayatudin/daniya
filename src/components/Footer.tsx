@@ -92,11 +92,11 @@ export default function Footer() {
             <div className="space-y-3.5 text-xs">
               <a href="tel:0995406060" className="flex items-center gap-2 hover:text-white transition-colors">
                 <Phone className="w-4 h-4 text-primary shrink-0" />
-                <span>0995406060</span>
+                <span>+2519 9540 6060</span>
               </a>
               <a href="tel:0912349866" className="flex items-center gap-2 hover:text-white transition-colors">
                 <Phone className="w-4 h-4 text-primary shrink-0" />
-                <span>0912349866</span>
+                <span>+2519 1234 9866</span>
               </a>
               <a href="mailto:Daniyaemploymentagency@gmail.com" className="flex items-center gap-2 hover:text-white transition-colors break-all">
                 <Mail className="w-4 h-4 text-primary shrink-0" />

@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 bg-navy-50/20 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-sm font-bold text-primary uppercase tracking-widest block mb-3 font-sans">
@@ -22,17 +22,17 @@ export default function Contact() {
 
         {/* Contact Grid */}
         <div className="grid lg:grid-cols-12 gap-12 items-stretch">
-          
+
           {/* Left Column: Direct Info Cards */}
           <div className="lg:col-span-5 flex flex-col justify-center">
-            
+
             <div className="space-y-6">
               <h3 className="text-xl font-bold text-navy-950 font-outfit mb-4">
                 Daniya Main Office Details
               </h3>
 
               <div className="grid sm:grid-cols-2 gap-4">
-                
+
                 {/* Phone Call Box */}
                 <div className="p-5 rounded-2xl border border-navy-100 bg-white shadow-xs hover:shadow-md transition-shadow duration-300">
                   <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center text-primary mb-4">
@@ -42,10 +42,10 @@ export default function Contact() {
                     Call Direct
                   </span>
                   <a href="tel:0995406060" className="block text-sm font-bold text-navy-950 hover:text-primary transition-colors mt-2">
-                    0995406060
+                    +2519 9540 6060
                   </a>
                   <a href="tel:0912349866" className="block text-sm font-bold text-navy-950 hover:text-primary transition-colors mt-1">
-                    0912349866
+                    +2519 1234 9866
                   </a>
                 </div>
 

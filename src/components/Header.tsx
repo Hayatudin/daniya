@@ -37,11 +37,11 @@ export default function Header() {
           <div className="flex flex-wrap justify-center sm:justify-start items-center gap-4">
             <a href="tel:0995406060" className="flex items-center gap-1.5 hover:text-primary transition-colors">
               <Phone className="w-3.5 h-3.5 text-primary" />
-              <span>0995406060</span>
+              <span>+2519 9540 6060</span>
             </a>
             <a href="tel:0912349866" className="flex items-center gap-1.5 hover:text-primary transition-colors">
               <Phone className="w-3.5 h-3.5 text-primary animate-pulse" />
-              <span>0912349866</span>
+              <span>+2519 1234 9866</span>
             </a>
             <a href="mailto:Daniyaemploymentagency@gmail.com" className="flex items-center gap-1.5 hover:text-primary transition-colors">
               <Mail className="w-3.5 h-3.5 text-primary" />
@@ -59,11 +59,10 @@ export default function Header() {
 
       {/* Main Header / Navigation */}
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
-          isScrolled
+        className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled
             ? "glass-effect shadow-md py-3 bg-white/80"
             : "bg-transparent py-5"
-        }`}
+          }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center">
@@ -119,11 +118,10 @@ export default function Header() {
 
         {/* Mobile Navigation Drawer */}
         <div
-          className={`md:hidden fixed inset-x-0 bg-white shadow-xl transition-all duration-300 ease-in-out border-b border-navy-100 ${
-            mobileMenuOpen
+          className={`md:hidden fixed inset-x-0 bg-white shadow-xl transition-all duration-300 ease-in-out border-b border-navy-100 ${mobileMenuOpen
               ? "top-[108px] opacity-100 visible py-6 px-4"
               : "top-[-400px] opacity-0 invisible"
-          }`}
+            }`}
         >
           <div className="flex flex-col gap-4">
             {navigation.map((item) => (
